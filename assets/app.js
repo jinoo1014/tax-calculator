@@ -1,5 +1,5 @@
 (function(){var w=document.querySelector('.wrap'),V=window.__VIEWS;if(!w||!V)return;var h='';for(var k in V)if(!document.getElementById(k))h+=V[k];w.insertAdjacentHTML('beforeend',h);})();
-/*! 세금 계산기 v25 · 빌드 2026-12-08 · ⓒ 이안세무회계컨설팅(세무사 서진우) · 무단 복제·배포·전송 금지 */
+/*! 세금 계산기 v25.1 · 빌드 2026-12-15 · ⓒ 이안세무회계컨설팅(세무사 서진우) · 무단 복제·배포·전송 금지 */
 /* ========== [모듈] data_gyeongbi.js ========== */
 /* 2025년 귀속 경비율 — 국세청고시 제2026-14호(2026.3.30.) 전 업종 1542개
  * 형식: 업종코드|업종명|단순경비율 기본율|단순경비율 초과율|기준경비율

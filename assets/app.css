@@ -1,4 +1,4 @@
-/*! 세금 계산기 v25 · 빌드 2026-12-08 · ⓒ 이안세무회계컨설팅(세무사 서진우) */
+/*! 세금 계산기 v25.1 · 빌드 2026-12-15 · ⓒ 이안세무회계컨설팅(세무사 서진우) */
 :root {
   --navy: #0f2a4a;
   --navy-deep: #0a1e36;
@@ -1426,6 +1426,8 @@ button.w33-x:hover { background: #f1f3f6; color: #c0392b; }
 .fm-rel::before { content: '관련 계산기'; font-size: 11px; color: var(--muted); align-self: center; margin-right: 2px; }
 .fm-rel a.rel-a { padding: 3px 10px; border: 1px solid var(--line); border-radius: 999px; background: #fafbfd; color: var(--navy); font-weight: 700; text-decoration: none; white-space: nowrap; }
 .fm-rel a.rel-a:hover { border-color: var(--navy); }
+.fm-b.hwp { background: #e7f4f8; color: #136a82; border-color: #c4e2ec; }
+.fm-b.link { background: #fff7e6; color: #8a5a00; border-color: #f0dcae; }
 
 /* ---------- 규제지역·권역 찾기 (지도) — 화면 전용 스코프 ---------- */
 #view-region {
