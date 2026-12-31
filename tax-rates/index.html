@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko">
 <!--
-  세금 계산기 v25.1 · 빌드 2026-12-15
+  세금 계산기 v26 · 빌드 2026-12-31
   ⓒ 이안세무회계컨설팅 (세무사 서진우) · https://pf.kakao.com/_JxjCrxb
   계산 로직·화면 구성·설명 문구와 자료의 선택·배열은 저작권법에 따라 보호받는 저작물입니다.
   무단 복제·배포·전송을 금합니다. 인용된 법령·고시·공고 원문 자체는 저작권법 제7조에 따라 보호 대상이 아닙니다.
@@ -30,10 +30,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#0f2540">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/app.css?v=54839fff">
-<script>window.__SITE={"key":"rate","base":"../","slug":{"sodeuk":"income-tax","saeop":"business-income","jonggyo":"religious-income","insurance":"social-insurance","pay":"salary","ilyong":"daily-worker","wage":"minimum-wage","bigwase":"one-home-exemption","chwideuk":"house-acquisition-tax","budongsan":"property-acquisition-tax","imdae":"rental-income","ganyi":"simplified-vat","gasan":"penalty-tax","rate":"tax-rates","region":"regulated-areas","bizcode":"business-code","forms":"forms"},"idx":"","v":"54839fff"};</script>
-<script defer src="../assets/views.js?v=54839fff"></script>
-<script defer src="../assets/app.js?v=54839fff"></script>
+<link rel="stylesheet" href="../assets/app.css?v=e5dcf7ff">
+<script>window.__SITE={"key":"rate","base":"../","slug":{"sodeuk":"income-tax","saeop":"business-income","jonggyo":"religious-income","insurance":"social-insurance","pay":"salary","ilyong":"daily-worker","wage":"minimum-wage","bigwase":"one-home-exemption","chwideuk":"house-acquisition-tax","budongsan":"property-acquisition-tax","imdae":"rental-income","ganyi":"simplified-vat","gasan":"penalty-tax","rate":"tax-rates","region":"regulated-areas","bizcode":"business-code","forms":"forms"},"idx":"","v":"e5dcf7ff"};</script>
+<script defer src="../assets/views.js?v=e5dcf7ff"></script>
+<script defer src="../assets/app.js?v=e5dcf7ff"></script>
 </head>
 <body class="calc-mode">
 <header class="site-head">
@@ -114,7 +114,7 @@
             <p class="rc-lead">양도소득세·퇴직소득세도 이 표를 씁니다. 지방소득세는 여기에 산출된 소득세의 10%가 따로 붙습니다.</p>
             <div class="rt-wrap"><table class="rt"><thead><tr><th>과세표준</th><th>세율</th><th>누진공제</th></tr></thead><tbody><tr><td class="rt-k">1,400만원 이하</td><td class="rt-r">6%</td><td>−</td></tr><tr><td class="rt-k">1,400만원 초과 5,000만원 이하</td><td class="rt-r">15%</td><td>1,260,000원</td></tr><tr><td class="rt-k">5,000만원 초과 8,800만원 이하</td><td class="rt-r">24%</td><td>5,760,000원</td></tr><tr><td class="rt-k">8,800만원 초과 1억 5,000만원 이하</td><td class="rt-r">35%</td><td>15,440,000원</td></tr><tr><td class="rt-k">1억 5,000만원 초과 3억원 이하</td><td class="rt-r">38%</td><td>19,940,000원</td></tr><tr><td class="rt-k">3억원 초과 5억원 이하</td><td class="rt-r">40%</td><td>25,940,000원</td></tr><tr><td class="rt-k">5억원 초과 10억원 이하</td><td class="rt-r">42%</td><td>35,940,000원</td></tr><tr><td class="rt-k">10억원 초과</td><td class="rt-r">45%</td><td>65,940,000원</td></tr></tbody></table></div>
             <p class="rc-note">누진공제 방식 — <b>과세표준 × 세율 − 누진공제</b>. 계산기와 같은 값을 씁니다.</p>
-            <div class="rc-src"><b>근거</b> 소득세법 제55조제1항<span>확인일 2026. 8. 23.</span></div>
+            <div class="rc-src"><b>근거</b> 소득세법 제55조제1항<span>확인일 2026. 12. 31.</span></div>
           </div>
         </div><div class="rate-card" id="rc-jonggyo-exp">
           <button class="rc-head" data-rid="jonggyo-exp" aria-expanded="false">
@@ -132,78 +132,78 @@
           <h3 class="rg-h"><i aria-hidden="true"></i>법인세<small>1</small></h3>
           <div class="rg-grid"><div class="rate-card" id="rc-corp">
           <button class="rc-head" data-rid="corp" aria-expanded="false">
-            <span class="rc-t"><b>법인세율</b><span class="rc-key">10~25%</span><small>4단계 누진 · 2026년 사업연도</small></span>
+            <span class="rc-t"><b>법인세율</b><span class="rc-key">10~25%</span><small>4단계 누진 · 2027년 사업연도</small></span>
             <span class="chev">▼</span>
           </button>
           <div class="rc-body">
             <p class="rc-lead">표가 <b>두 개</b>입니다. 대부분은 위쪽 표를 쓰고, 성실신고확인 대상인 부동산임대업 법인 등은 아래쪽 표를 씁니다.</p>
             <div class="rt-cap">일반 내국법인 <em>제1호</em></div><div class="rt-wrap"><table class="rt"><thead><tr><th>과세표준</th><th>세율</th><th>누진공제</th></tr></thead><tbody><tr><td class="rt-k">2억원 이하</td><td class="rt-r">10%</td><td>−</td></tr><tr><td class="rt-k">2억원 초과 200억원 이하</td><td class="rt-r">20%</td><td>20,000,000원</td></tr><tr><td class="rt-k">200억원 초과 3,000억원 이하</td><td class="rt-r">22%</td><td>420,000,000원</td></tr><tr><td class="rt-k">3,000억원 초과</td><td class="rt-r">25%</td><td>9,420,000,000원</td></tr></tbody></table></div><div class="rt-cap">성실신고확인 대상 법인 등 <em>제2호</em></div><div class="rt-wrap"><table class="rt"><thead><tr><th>과세표준</th><th>세율</th><th>누진공제</th></tr></thead><tbody><tr><td class="rt-k">200억원 이하</td><td class="rt-r">20%</td><td>−</td></tr><tr><td class="rt-k">200억원 초과 3,000억원 이하</td><td class="rt-r">22%</td><td>400,000,000원</td></tr><tr><td class="rt-k">3,000억원 초과</td><td class="rt-r">25%</td><td>9,400,000,000원</td></tr></tbody></table></div>
             <p class="rc-note">아래쪽 표는 법인세법 <b>제60조의2제1항제1호</b>에 해당하는 내국법인 — 부동산임대업을 주된 사업으로 하는 등 대통령령으로 정하는 요건에 해당하는 법인입니다. <b>2억원 이하 10% 구간을 쓰지 못하고 20%부터 시작합니다.</b> 법인지방소득세는 별도로 각 구간 세율의 10%가 붙습니다.</p>
-            <div class="rc-src"><b>근거</b> 법인세법 제55조제1항 제1호·제2호<span>확인일 2026. 8. 23.</span></div>
+            <div class="rc-src"><b>근거</b> 법인세법 제55조제1항 제1호·제2호<span>확인일 2026. 12. 31.</span></div>
           </div>
         </div></div>
         </section><section class="rg" style="--gc:#d9622b">
           <h3 class="rg-h"><i aria-hidden="true"></i>양도소득세<small>3</small></h3>
           <div class="rg-grid"><div class="rate-card" id="rc-yangdo">
           <button class="rc-head" data-rid="yangdo" aria-expanded="false">
-            <span class="rc-t"><b>양도소득세율 — 자산·보유기간별</b><span class="rc-key">6~70%</span><small>보유기간·자산별 · 2026년 양도분</small></span>
+            <span class="rc-t"><b>양도소득세율 — 자산·보유기간별</b><span class="rc-key">6~70%</span><small>보유기간·자산별 · 2027년 양도분</small></span>
             <span class="chev">▼</span>
           </button>
           <div class="rc-body">
             <p class="rc-lead">하나의 자산이 둘 이상에 해당하면 <b>세액이 큰 쪽</b>을 적용합니다 (같은 항 후단).</p>
             <div class="rt-cap">토지·건물·부동산에 관한 권리</div><div class="rt-wrap"><table class="rt"><thead><tr><th>구분</th><th>세율</th><th>주택·조합원입주권·분양권</th></tr></thead><tbody><tr><td class="rt-k">보유 2년 이상</td><td class="rt-r">기본세율 6~45%</td><td>분양권은 60% <em>제1호</em></td></tr><tr><td class="rt-k">보유 1년 이상 2년 미만</td><td class="rt-r">40%</td><td>60% <em>제2호</em></td></tr><tr><td class="rt-k">보유 1년 미만</td><td class="rt-r">50%</td><td>70% <em>제3호</em></td></tr><tr><td class="rt-k">미등기 양도</td><td class="rt-r">70% <em>제10호</em></td><td>—</td></tr></tbody></table></div><div class="rt-cap">비사업용 토지 <em>제8호</em></div><div class="rt-wrap"><table class="rt"><thead><tr><th>과세표준</th><th>세율</th><th>누진공제</th></tr></thead><tbody><tr><td class="rt-k">1,400만원 이하</td><td class="rt-r">16%</td><td>−</td></tr><tr><td class="rt-k">1,400만원 초과 5,000만원 이하</td><td class="rt-r">25%</td><td>1,260,000원</td></tr><tr><td class="rt-k">5,000만원 초과 8,800만원 이하</td><td class="rt-r">34%</td><td>5,760,000원</td></tr><tr><td class="rt-k">8,800만원 초과 1억 5,000만원 이하</td><td class="rt-r">45%</td><td>15,440,000원</td></tr><tr><td class="rt-k">1억 5,000만원 초과 3억원 이하</td><td class="rt-r">48%</td><td>19,940,000원</td></tr><tr><td class="rt-k">3억원 초과 5억원 이하</td><td class="rt-r">50%</td><td>25,940,000원</td></tr><tr><td class="rt-k">5억원 초과 10억원 이하</td><td class="rt-r">52%</td><td>35,940,000원</td></tr><tr><td class="rt-k">10억원 초과</td><td class="rt-r">55%</td><td>65,940,000원</td></tr></tbody></table></div><div class="rt-cap">주식 등 <em>제11호</em> <small>상장·비상장 주식 (§94①3호 가·나목)</small></div><div class="rt-wrap"><table class="rt"><thead><tr><th>구분</th><th>세율</th><th>근거</th></tr></thead><tbody><tr><td class="rt-k">대주주 · 1년 미만 보유 · 중소기업 외</td><td class="rt-r">30%</td><td>가목 1)</td></tr><tr><td class="rt-k">대주주 · 그 밖 · 과세표준 3억원 이하</td><td class="rt-r">20%</td><td>가목 2)</td></tr><tr><td class="rt-k">대주주 · 그 밖 · 과세표준 3억원 초과</td><td class="rt-r">25% <small>누진공제 6,000만원</small></td><td>가목 2)</td></tr><tr><td class="rt-k">대주주 아닌 자 · 중소기업 주식</td><td class="rt-r">10%</td><td>나목 1)</td></tr><tr><td class="rt-k">대주주 아닌 자 · 그 밖의 주식</td><td class="rt-r">20%</td><td>나목 2)</td></tr></tbody></table></div><div class="rt-cap">주식 등 <em>제12호</em> <small>외국법인 발행·외국 시장 상장 (§94①3호 다목)</small></div><div class="rt-wrap"><table class="rt"><thead><tr><th>구분</th><th>세율</th><th>근거</th></tr></thead><tbody><tr><td class="rt-k">중소기업의 주식 등</td><td class="rt-r">10%</td><td>가목</td></tr><tr><td class="rt-k">그 밖의 주식 등</td><td class="rt-r">20%</td><td>나목</td></tr></tbody></table></div><div class="rt-cap">그 밖</div><div class="rt-wrap"><table class="rt"><thead><tr><th>구분</th><th>세율</th><th>비고</th></tr></thead><tbody><tr><td class="rt-k">파생상품 등</td><td class="rt-r">20% <em>제13호</em></td><td>자본시장 육성을 위해 인하할 수 있습니다 (제6항)</td></tr><tr><td class="rt-k">신탁 수익권 · 3억원 이하</td><td class="rt-r">20% <em>제14호</em></td><td></td></tr><tr><td class="rt-k">신탁 수익권 · 3억원 초과</td><td class="rt-r">25% <small>누진공제 6,000만원</small></td><td></td></tr></tbody></table></div>
             <p class="rc-note">기본세율은 위 「종합소득세 기본세율」 표와 같습니다 (제104조제1항제1호가 제55조제1항을 그대로 부릅니다).<br><b>제12호는 제11호와 다릅니다.</b> 외국법인이 발행했거나 외국 시장에 상장된 주식 등은 <b>대주주 구분도, 1년 미만 보유 30%도 없습니다.</b> 중소기업 10% / 그 밖 20% 두 가지뿐입니다.</p>
-            <div class="rc-src"><b>근거</b> 소득세법 제104조제1항<span>확인일 2026. 8. 23.</span></div>
+            <div class="rc-src"><b>근거</b> 소득세법 제104조제1항<span>확인일 2026. 12. 31.</span></div>
           </div>
         </div><div class="rate-card" id="rc-yangdo-jung">
           <button class="rc-head" data-rid="yangdo-jung" aria-expanded="false">
-            <span class="rc-t"><b>양도소득세 주요 중과</b><span class="rc-key">+10~30%p</span><small>기본세율에 더함 · 2026년 양도분</small></span>
+            <span class="rc-t"><b>양도소득세 주요 중과</b><span class="rc-key">+5~30%p</span><small>기본세율에 더함 · 2027년 양도분</small></span>
             <span class="chev">▼</span>
           </button>
           <div class="rc-body">
             <p class="rc-lead">기본세율에 <b>퍼센트포인트를 더하는</b> 방식입니다. 보유 2년 미만이면 단기세율과 비교해 큰 쪽을 씁니다.</p>
-            <div class="rt-wrap"><table class="rt"><thead><tr><th>구분</th><th>가산</th><th>근거</th></tr></thead><tbody><tr><td class="rt-k">지정지역 안의 비사업용 토지</td><td class="rt-r">+10%p</td><td>제4항 제3호</td></tr><tr><td class="rt-k">조정대상지역 1세대 2주택</td><td class="rt-r">+20%p</td><td>제7항 제1호</td></tr><tr><td class="rt-k">조정대상지역 1주택 + 조합원입주권·분양권 1개</td><td class="rt-r">+20%p</td><td>제7항 제2호</td></tr><tr><td class="rt-k">조정대상지역 1세대 3주택 이상</td><td class="rt-r">+30%p</td><td>제7항 제3호</td></tr><tr><td class="rt-k">조정대상지역 주택+입주권+분양권 합계 3 이상</td><td class="rt-r">+30%p</td><td>제7항 제4호</td></tr></tbody></table></div>
+            <div class="rt-wrap"><table class="rt"><thead><tr><th>구분</th><th>가산</th><th>근거</th></tr></thead><tbody><tr><td class="rt-k">지정지역 안의 비사업용 토지</td><td class="rt-r">+10%p</td><td>제4항 제3호</td></tr><tr><td class="rt-k">조정대상지역 1세대 2주택</td><td class="rt-r">+20%p</td><td>제7항 제1호</td></tr><tr><td class="rt-k">조정대상지역 1주택 + 조합원입주권·분양권 1개</td><td class="rt-r">+20%p</td><td>제7항 제2호</td></tr><tr><td class="rt-k">조정대상지역 1세대 3주택 이상</td><td class="rt-r">+30%p</td><td>제7항 제3호</td></tr><tr><td class="rt-k">조정대상지역 주택+입주권+분양권 합계 3 이상</td><td class="rt-r">+30%p</td><td>제7항 제4호</td></tr><tr><td class="rt-k">위 주택 중 대통령령으로 정하는 주택 · 2027년 양도</td><td class="rt-r">+5%p <small>3주택 이상 +10%p</small></td><td>제8항 제1호</td></tr><tr><td class="rt-k">위 주택 중 대통령령으로 정하는 주택 · 2028년 양도</td><td class="rt-r">+10%p <small>3주택 이상 +15%p</small></td><td>제8항 제2호</td></tr></tbody></table></div>
             <p class="rc-note"><b>여기까지만 담았습니다.</b> 장기임대주택 등 제외 대상, 한시 배제, 보유기간 계산 특례는 시행령에서 다시 갈리므로 <b>개별 판단이 필요합니다.</b> 조정대상지역 해당 여부는 <a href="#규제지역">규제지역·권역 찾기</a>에서 취득일 기준으로 확인하실 수 있습니다.</p>
-            <div class="rc-src"><b>근거</b> 소득세법 제104조제4항·제7항<span>확인일 2026. 8. 23.</span></div>
+            <div class="rc-src"><b>근거</b> 소득세법 제104조제4항·제7항·제8항<span>확인일 2026. 12. 31.</span></div>
           </div>
         </div><div class="rate-card" id="rc-ltc">
           <button class="rc-head" data-rid="ltc" aria-expanded="false">
-            <span class="rc-t"><b>장기보유특별공제율</b><span class="rc-key">최대 80%</span><small>1주택 거주 시 · 그 밖 최대 30% · 2026년 양도분</small></span>
+            <span class="rc-t"><b>장기보유특별공제율</b><span class="rc-key">최대 80%</span><small>1주택 거주 시 · 그 밖 최대 30% · 2027년 양도분</small></span>
             <span class="chev">▼</span>
           </button>
           <div class="rc-body">
             <p class="rc-lead"><b>표2</b>는 1세대1주택이면서 <b>거주 2년 이상</b>일 때. 보유+거주를 더해 최대 80%. 그 밖은 <b>표1</b>(최대 30%).</p>
             <div class="rt-wrap"><table class="rt"><thead><tr><th>기간</th><th>표1</th><th>표2 보유</th><th>표2 거주</th></tr></thead><tbody><tr><td class="rt-k">2년 이상</td><td class="rt-r">—</td><td class="rt-r">—</td><td class="rt-r">8%<small>보유 3년 이상일 때</small></td></tr><tr><td class="rt-k">3년 이상</td><td class="rt-r">6%</td><td class="rt-r">12%</td><td class="rt-r">12%</td></tr><tr><td class="rt-k">4년 이상</td><td class="rt-r">8%</td><td class="rt-r">16%</td><td class="rt-r">16%</td></tr><tr><td class="rt-k">5년 이상</td><td class="rt-r">10%</td><td class="rt-r">20%</td><td class="rt-r">20%</td></tr><tr><td class="rt-k">6년 이상</td><td class="rt-r">12%</td><td class="rt-r">24%</td><td class="rt-r">24%</td></tr><tr><td class="rt-k">7년 이상</td><td class="rt-r">14%</td><td class="rt-r">28%</td><td class="rt-r">28%</td></tr><tr><td class="rt-k">8년 이상</td><td class="rt-r">16%</td><td class="rt-r">32%</td><td class="rt-r">32%</td></tr><tr><td class="rt-k">9년 이상</td><td class="rt-r">18%</td><td class="rt-r">36%</td><td class="rt-r">36%</td></tr><tr><td class="rt-k">10년 이상</td><td class="rt-r">20%</td><td class="rt-r">40%</td><td class="rt-r">40%</td></tr><tr><td class="rt-k">11년 이상</td><td class="rt-r">22%</td><td class="rt-r">40%</td><td class="rt-r">40%</td></tr><tr><td class="rt-k">12년 이상</td><td class="rt-r">24%</td><td class="rt-r">40%</td><td class="rt-r">40%</td></tr><tr><td class="rt-k">13년 이상</td><td class="rt-r">26%</td><td class="rt-r">40%</td><td class="rt-r">40%</td></tr><tr><td class="rt-k">14년 이상</td><td class="rt-r">28%</td><td class="rt-r">40%</td><td class="rt-r">40%</td></tr><tr><td class="rt-k">15년 이상</td><td class="rt-r">30%</td><td class="rt-r">40%</td><td class="rt-r">40%</td></tr></tbody></table></div>
             <p class="rc-note">보유기간 3년 미만은 공제가 없습니다. 미등기 양도자산과 조정대상지역 중과 대상 주택은 제외(제2항 괄호). 12억 초과분 세액은 <a href="#비과세">1세대1주택 비과세 계산기</a>에서 확인하세요.</p>
-            <div class="rc-src"><b>근거</b> 소득세법 제95조제2항, 같은 법 시행령 제159조의4<span>확인일 2026. 10. 4.</span></div>
+            <div class="rc-src"><b>근거</b> 소득세법 제95조제2항, 같은 법 시행령 제159조의4<span>확인일 2026. 12. 31.</span></div>
           </div>
         </div></div>
         </section><section class="rg" style="--gc:#0f8a64">
           <h3 class="rg-h"><i aria-hidden="true"></i>상속·증여세<small>1</small></h3>
           <div class="rg-grid"><div class="rate-card" id="rc-sangsok">
           <button class="rc-head" data-rid="sangsok" aria-expanded="false">
-            <span class="rc-t"><b>상속세율 · 증여세율</b><span class="rc-key">10~50%</span><small>5단계 · 증여세 같음 · 2026년</small></span>
+            <span class="rc-t"><b>상속세율 · 증여세율</b><span class="rc-key">10~50%</span><small>5단계 · 증여세 같음 · 2027년</small></span>
             <span class="chev">▼</span>
           </button>
           <div class="rc-body">
             <p class="rc-lead"><b>증여세도 같은 표를 씁니다.</b> 제56조가 상속세율(제26조)을 그대로 준용하기 때문에 세율표가 따로 없습니다.</p>
             <div class="rt-wrap"><table class="rt"><thead><tr><th>과세표준</th><th>세율</th><th>누진공제</th></tr></thead><tbody><tr><td class="rt-k">1억원 이하</td><td class="rt-r">10%</td><td>−</td></tr><tr><td class="rt-k">1억원 초과 5억원 이하</td><td class="rt-r">20%</td><td>10,000,000원</td></tr><tr><td class="rt-k">5억원 초과 10억원 이하</td><td class="rt-r">30%</td><td>60,000,000원</td></tr><tr><td class="rt-k">10억원 초과 30억원 이하</td><td class="rt-r">40%</td><td>160,000,000원</td></tr><tr><td class="rt-k">30억원 초과</td><td class="rt-r">50%</td><td>460,000,000원</td></tr></tbody></table></div>
             <p class="rc-note">세율만 같을 뿐 <b>공제와 과세표준 계산은 전혀 다릅니다.</b> 상속공제(일괄공제·배우자상속공제 등)와 증여재산공제는 별개이고, 세대생략 할증도 따로 붙습니다.</p>
-            <div class="rc-src"><b>근거</b> 상속세 및 증여세법 제26조 · 제56조<span>확인일 2026. 8. 23.</span></div>
+            <div class="rc-src"><b>근거</b> 상속세 및 증여세법 제26조 · 제56조<span>확인일 2026. 12. 31.</span></div>
           </div>
         </div></div>
         </section><section class="rg" style="--gc:#c2417a">
           <h3 class="rg-h"><i aria-hidden="true"></i>4대보험<small>1</small></h3>
           <div class="rg-grid"><div class="rate-card" id="rc-insurance">
           <button class="rc-head" data-rid="insurance" aria-expanded="false">
-            <span class="rc-t"><b>4대보험 요율</b><span class="rc-key">9.99%</span><small>근로자 부담 합계 (2026년 9.72%) · 2027년</small></span>
+            <span class="rc-t"><b>4대보험 요율</b><span class="rc-key">10.09%</span><small>근로자 부담 합계 (2026년 9.72%) · 2027년</small></span>
             <span class="chev">▼</span>
           </button>
           <div class="rc-body">
             <p class="rc-lead">직장가입자 기준, 2027년 1월 1일부터 적용되는 요율입니다. 작은 글씨는 2026년 값입니다. 계산기는 계산하는 날짜에 맞는 해의 요율을 씁니다.</p>
-            <div class="rt-cap">보험료율</div><div class="rt-wrap"><table class="rt"><thead><tr><th>보험</th><th>근로자</th><th>사업주</th></tr></thead><tbody><tr><td class="rt-k">국민연금<small>합계 10% (26년 9.5%)</small></td><td class="rt-r">5%<small>26년 4.75%</small></td><td class="rt-r">5%<small>26년 4.75%</small></td></tr><tr><td class="rt-k">건강보험<small>합계 7.19%</small></td><td class="rt-r">3.595%<small>26년 같음</small></td><td class="rt-r">3.595%<small>26년 같음</small></td></tr><tr><td class="rt-k">장기요양<small>건보료×13.90% (26년 13.14%)</small></td><td class="rt-r">0.4997%<small>26년 0.4724%</small></td><td class="rt-r">0.4997%<small>26년 0.4724%</small></td></tr><tr><td class="rt-k">고용보험 실업급여<small>합계 1.8%</small></td><td class="rt-r">0.9%<small>26년 같음</small></td><td class="rt-r">0.9%<small>26년 같음</small></td></tr><tr><td class="rt-k">고용안정<small>직업능력개발</small></td><td class="rt-r">없음</td><td class="rt-r">0.25~0.85%<small>아래 표</small></td></tr><tr><td class="rt-k">산재보험</td><td class="rt-r">없음</td><td class="rt-r">업종별<small>고용노동부 고시</small></td></tr></tbody></table></div><div class="rt-cap">고용보험 고용안정·직업능력개발 <em>사업주 전액</em></div><div class="rt-wrap"><table class="rt"><thead><tr><th>사업장 규모</th><th>요율</th></tr></thead><tbody><tr><td class="rt-k">상시근로자 150명 미만</td><td class="rt-r">0.25%</td></tr><tr><td class="rt-k">150명 이상 · 우선지원대상기업</td><td class="rt-r">0.45%</td></tr><tr><td class="rt-k">150명 이상 1,000명 미만</td><td class="rt-r">0.65%</td></tr><tr><td class="rt-k">1,000명 이상 및 국가·지자체</td><td class="rt-r">0.85%</td></tr></tbody></table></div><div class="rt-cap">상한 · 하한</div><div class="rt-wrap"><table class="rt"><thead><tr><th>구분</th><th>금액</th><th>기간</th></tr></thead><tbody><tr><td class="rt-k">국민연금 상한<small>기준소득월액</small></td><td>6,590,000원</td><td>26.7.~27.6.</td></tr><tr><td class="rt-k">국민연금 하한<small>기준소득월액</small></td><td>410,000원</td><td>26.7.~27.6.</td></tr><tr><td class="rt-k">건강보험 상한<small>월 보험료, 노사 합계</small></td><td>9,183,480원</td><td>2026년<small>27년 고시 전</small></td></tr><tr><td class="rt-k">건강보험 하한<small>월 보험료</small></td><td>20,160원</td><td>2026년<small>27년 고시 전</small></td></tr></tbody></table></div>
-            <p class="rc-note">근거: 국민연금법 부칙 &lt;법률 제20903호&gt; 제4조제1항(2027년 각 1만분의 500) · 국민건강보험법 시행령 제44조제1항 · 노인장기요양보험법 제9조제1항·시행령 제4조(2027년 0.9994%는 2026.10.30. 장기요양위원회 의결, 시행령 개정 전) · 고용보험료징수법 시행령 제12조제1항 · 건강보험 상·하한은 보건복지부고시 제2025-222호. 두루누리 지원까지 반영한 실제 부담액은 <a href="#4대보험">4대보험 계산기</a>에서 확인하세요.</p>
-            <div class="rc-src"><b>근거</b> 국민연금법 부칙 · 국민건강보험법 시행령 · 노인장기요양보험법 시행령 · 징수법 시행령<span>확인일 2026. 8. 23.</span></div>
+            <div class="rt-cap">보험료율</div><div class="rt-wrap"><table class="rt"><thead><tr><th>보험</th><th>근로자</th><th>사업주</th></tr></thead><tbody><tr><td class="rt-k">국민연금<small>합계 10% (26년 9.5%)</small></td><td class="rt-r">5%<small>26년 4.75%</small></td><td class="rt-r">5%<small>26년 4.75%</small></td></tr><tr><td class="rt-k">건강보험<small>합계 7.19%</small></td><td class="rt-r">3.595%<small>26년 같음</small></td><td class="rt-r">3.595%<small>26년 같음</small></td></tr><tr><td class="rt-k">장기요양<small>건보료×13.90% (26년 13.14%)</small></td><td class="rt-r">0.4997%<small>26년 0.4724%</small></td><td class="rt-r">0.4997%<small>26년 0.4724%</small></td></tr><tr><td class="rt-k">고용보험 실업급여<small>합계 2% (26년 1.8%)</small></td><td class="rt-r">1%<small>26년 0.9%</small></td><td class="rt-r">1%<small>26년 0.9%</small></td></tr><tr><td class="rt-k">고용안정<small>직업능력개발</small></td><td class="rt-r">없음</td><td class="rt-r">0.25~0.85%<small>아래 표</small></td></tr><tr><td class="rt-k">산재보험</td><td class="rt-r">없음</td><td class="rt-r">업종별<small>고용노동부 고시</small></td></tr></tbody></table></div><div class="rt-cap">고용보험 고용안정·직업능력개발 <em>사업주 전액</em></div><div class="rt-wrap"><table class="rt"><thead><tr><th>사업장 규모</th><th>요율</th></tr></thead><tbody><tr><td class="rt-k">상시근로자 150명 미만</td><td class="rt-r">0.25%</td></tr><tr><td class="rt-k">150명 이상 · 우선지원대상기업</td><td class="rt-r">0.45%</td></tr><tr><td class="rt-k">150명 이상 1,000명 미만</td><td class="rt-r">0.65%</td></tr><tr><td class="rt-k">1,000명 이상 및 국가·지자체</td><td class="rt-r">0.85%</td></tr></tbody></table></div><div class="rt-cap">상한 · 하한</div><div class="rt-wrap"><table class="rt"><thead><tr><th>구분</th><th>금액</th><th>기간</th></tr></thead><tbody><tr><td class="rt-k">국민연금 상한<small>기준소득월액</small></td><td>6,590,000원</td><td>26.7.~27.6.</td></tr><tr><td class="rt-k">국민연금 하한<small>기준소득월액</small></td><td>410,000원</td><td>26.7.~27.6.</td></tr><tr><td class="rt-k">건강보험 상한<small>월 보험료, 노사 합계</small></td><td>9,431,580원</td><td>2027년<small>26년 9,183,480원</small></td></tr><tr><td class="rt-k">건강보험 하한<small>월 보험료</small></td><td>20,160원</td><td>2027년<small>26년 같음</small></td></tr></tbody></table></div>
+            <p class="rc-note">근거: 국민연금법 부칙 &lt;법률 제20903호&gt; 제4조제1항(2027년 각 1만분의 500) · 국민건강보험법 시행령 제44조제1항 · 노인장기요양보험법 제9조제1항·시행령 제4조(2027년 100만분의 9,994) · 고용보험료징수법 시행령 제12조제1항(2027년 실업급여 1천분의 20) · 건강보험 상·하한은 보건복지부고시 제2026-280호. 두루누리 지원까지 반영한 실제 부담액은 <a href="#4대보험">4대보험 계산기</a>에서 확인하세요.</p>
+            <div class="rc-src"><b>근거</b> 국민연금법 부칙 · 국민건강보험법 시행령 · 노인장기요양보험법 시행령 · 징수법 시행령<span>확인일 2026. 12. 31.</span></div>
           </div>
         </div></div>
         </section><section class="rg" style="--gc:#1f8fa6">
@@ -224,14 +224,14 @@
           <h3 class="rg-h"><i aria-hidden="true"></i>취득세<small>2</small></h3>
           <div class="rg-grid"><div class="rate-card" id="rc-chwideuk">
           <button class="rc-head" data-rid="chwideuk" aria-expanded="false">
-            <span class="rc-t"><b>주택 취득세율</b><span class="rc-key">1~12%</span><small>표준 · 다주택 중과 · 2026년</small></span>
+            <span class="rc-t"><b>주택 취득세율</b><span class="rc-key">1~12%</span><small>표준 · 다주택 중과 · 2027년</small></span>
             <span class="chev">▼</span>
           </button>
           <div class="rc-body">
             <p class="rc-lead">취득세에 <b>지방교육세·농어촌특별세</b>가 붙습니다. 전용면적 85㎡ 이하 주택은 농어촌특별세가 없습니다.</p>
             <div class="rt-cap">표준세율 <em>제11조제1항</em></div><div class="rt-wrap"><table class="rt"><thead><tr><th>취득 원인</th><th>세율</th></tr></thead><tbody><tr><td class="rt-k">유상 · 6억원 이하<small>제8호 가목</small></td><td class="rt-r">1%</td></tr><tr><td class="rt-k">유상 · 6억원 초과 9억원 이하<small>제8호 나목</small></td><td class="rt-r">(가액×2÷3억 − 3)%<small>7억 1.67% · 8억 2.33%</small></td></tr><tr><td class="rt-k">유상 · 9억원 초과<small>제8호 다목</small></td><td class="rt-r">3%</td></tr><tr><td class="rt-k">증여<small>제2호</small></td><td class="rt-r">3.5%</td></tr><tr><td class="rt-k">상속<small>제1호 나목</small></td><td class="rt-r">2.8%</td></tr><tr><td class="rt-k">신축<small>제3호</small></td><td class="rt-r">2.8%</td></tr></tbody></table></div><div class="rt-cap">다주택 · 법인 중과 <em>제13조의2</em></div><div class="rt-wrap"><table class="rt"><thead><tr><th>취득 후 주택 수</th><th>조정대상지역</th><th>그 밖 지역</th></tr></thead><tbody><tr><td class="rt-k">1주택</td><td class="rt-r">1~3%</td><td class="rt-r">1~3%</td></tr><tr><td class="rt-k">2주택</td><td class="rt-r">8%<small>일시적 2주택 제외</small></td><td class="rt-r">1~3%</td></tr><tr><td class="rt-k">3주택</td><td class="rt-r">12%</td><td class="rt-r">8%</td></tr><tr><td class="rt-k">4주택 이상</td><td class="rt-r">12%</td><td class="rt-r">12%</td></tr><tr><td class="rt-k">법인</td><td class="rt-r">12%</td><td class="rt-r">12%</td></tr><tr><td class="rt-k">증여 · 시가표준 3억원 이상</td><td class="rt-r">12%</td><td class="rt-r">3.5%</td></tr></tbody></table></div><div class="rt-cap">합계 부담률 <em>취득세 + 지방교육세 + 농어촌특별세</em></div><div class="rt-wrap"><table class="rt"><thead><tr><th>구분</th><th>85㎡ 이하</th><th>85㎡ 초과</th></tr></thead><tbody><tr><td class="rt-k">6억원 이하</td><td class="rt-r">1.1%</td><td class="rt-r">1.3%</td></tr><tr><td class="rt-k">9억원 초과</td><td class="rt-r">3.3%</td><td class="rt-r">3.5%</td></tr><tr><td class="rt-k">8% 중과</td><td class="rt-r">8.4%</td><td class="rt-r">9.0%</td></tr><tr><td class="rt-k">12% 중과</td><td class="rt-r">12.4%</td><td class="rt-r">13.4%</td></tr><tr><td class="rt-k">증여</td><td class="rt-r">3.8%</td><td class="rt-r">4.0%</td></tr><tr><td class="rt-k">상속</td><td class="rt-r">2.96%</td><td class="rt-r">3.16%</td></tr></tbody></table></div>
             <p class="rc-note">생애최초 감면(지방세특례제한법 제36조의3)과 중과 제외 주택은 개별 판단이 필요합니다. 실제 세액은 <a href="#취득세">주택 취득세 계산기</a>에서 확인하세요.</p>
-            <div class="rc-src"><b>근거</b> 지방세법 제11조제1항 · 제13조의2 · 제151조제1항, 농어촌특별세법 제5조제1항<span>확인일 2026. 10. 4.</span></div>
+            <div class="rc-src"><b>근거</b> 지방세법 제11조제1항 · 제13조의2 · 제151조제1항, 농어촌특별세법 제5조제1항<span>확인일 2026. 12. 31.</span></div>
           </div>
         </div><div class="rate-card" id="rc-budongsan">
           <button class="rc-head" data-rid="budongsan" aria-expanded="false">

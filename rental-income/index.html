@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko">
 <!--
-  세금 계산기 v25.1 · 빌드 2026-12-15
+  세금 계산기 v26 · 빌드 2026-12-31
   ⓒ 이안세무회계컨설팅 (세무사 서진우) · https://pf.kakao.com/_JxjCrxb
   계산 로직·화면 구성·설명 문구와 자료의 선택·배열은 저작권법에 따라 보호받는 저작물입니다.
   무단 복제·배포·전송을 금합니다. 인용된 법령·고시·공고 원문 자체는 저작권법 제7조에 따라 보호 대상이 아닙니다.
@@ -30,10 +30,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#0f2540">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/app.css?v=54839fff">
-<script>window.__SITE={"key":"imdae","base":"../","slug":{"sodeuk":"income-tax","saeop":"business-income","jonggyo":"religious-income","insurance":"social-insurance","pay":"salary","ilyong":"daily-worker","wage":"minimum-wage","bigwase":"one-home-exemption","chwideuk":"house-acquisition-tax","budongsan":"property-acquisition-tax","imdae":"rental-income","ganyi":"simplified-vat","gasan":"penalty-tax","rate":"tax-rates","region":"regulated-areas","bizcode":"business-code","forms":"forms"},"idx":"","v":"54839fff"};</script>
-<script defer src="../assets/views.js?v=54839fff"></script>
-<script defer src="../assets/app.js?v=54839fff"></script>
+<link rel="stylesheet" href="../assets/app.css?v=e5dcf7ff">
+<script>window.__SITE={"key":"imdae","base":"../","slug":{"sodeuk":"income-tax","saeop":"business-income","jonggyo":"religious-income","insurance":"social-insurance","pay":"salary","ilyong":"daily-worker","wage":"minimum-wage","bigwase":"one-home-exemption","chwideuk":"house-acquisition-tax","budongsan":"property-acquisition-tax","imdae":"rental-income","ganyi":"simplified-vat","gasan":"penalty-tax","rate":"tax-rates","region":"regulated-areas","bizcode":"business-code","forms":"forms"},"idx":"","v":"e5dcf7ff"};</script>
+<script defer src="../assets/views.js?v=e5dcf7ff"></script>
+<script defer src="../assets/app.js?v=e5dcf7ff"></script>
 </head>
 <body class="calc-mode">
 <header class="site-head">
@@ -208,7 +208,7 @@
           <div class="nb-body">
             <ul>
               <li>1주택 월세 비과세 — 소득세법 <b>제12조제2호나목</b>. 기준시가 12억원 초과·국외 주택은 제외. 주택 수는 부부 합산, 공동소유는 지분이 가장 큰 사람 — 시행령 <b>제8조의2제3항</b></li>
-              <li>간주임대료 대상 — 소득세법 <b>제25조제1항</b>. ① 3주택 이상 + 보증금 합계 3억원 초과 ② 2주택(기준시가 12억원 이하 주택은 주택 수에서 뺌) + 보증금 합계 12억원 초과(시행령 <b>제53조제1항</b>). 40㎡·기준시가 2억원 이하 소형주택은 2026.12.31.까지 주택 수에서 뺌. 소형주택의 보증금에는 간주임대료를 계산하지 않음 — 국세청 <b>서면법규과-214</b>(2014.3.10.)</li>
+              <li>간주임대료 대상 — 소득세법 <b>제25조제1항</b>. ① 3주택 이상 + 보증금 합계 3억원 초과 ② 2주택(기준시가 12억원 이하 주택은 주택 수에서 뺌) + 보증금 합계 12억원 초과(시행령 <b>제53조제1항</b>). 40㎡·기준시가 2억원 이하 소형주택은 2029.12.31.까지 주택 수에서 뺌. 소형주택의 보증금에는 간주임대료를 계산하지 않음 — 국세청 <b>서면법규과-214</b>(2014.3.10.)</li>
               <li>간주임대료 = (보증금 − 3억원) × 60% × 연 3.1% — 시행령 <b>제53조제4항제1호</b>(추계), 이자율은 시행규칙 <b>제23조제1항</b>. 여러 채면 보증금이 큰 주택부터 3억원을 뺌</li>
               <li>분리과세는 주택임대 수입금액 합계 2천만원 이하일 때 선택 — 소득세법 <b>제14조제3항제7호</b>, <b>제64조의2제1항</b></li>
               <li>분리과세 소득금액 = 수입 × (1 − 50%) − 200만원. 등록임대주택은 60%·400만원 — 소득세법 <b>제64조의2제2항</b>, 시행령 <b>제122조의2제1항·제7항</b>. 공제(200만·400만원)는 다른 종합소득금액 2천만원 이하일 때만</li>
@@ -264,7 +264,7 @@
           <tr><td>3주택 이상</td><td>과세</td><td>보증금 합계 <b>3억원 초과</b>분</td></tr>
         </tbody>
       </table></div>
-      <p class="know-n">소득세법 제12조제2호나목, 제25조제1항, 시행령 제53조제1항. 주택 수는 본인과 배우자 것을 합산합니다(시행령 제8조의2제3항제4호). 주거전용 40㎡ 이하이면서 기준시가 2억원 이하인 주택은 2026.12.31.까지 보증금 과세의 주택 수에서 뺍니다(제25조제1항 단서).</p>
+      <p class="know-n">소득세법 제12조제2호나목, 제25조제1항, 시행령 제53조제1항. 주택 수는 본인과 배우자 것을 합산합니다(시행령 제8조의2제3항제4호). 주거전용 40㎡ 이하이면서 기준시가 2억원 이하인 주택은 2029.12.31.까지 보증금 과세의 주택 수에서 뺍니다(제25조제1항 단서).</p>
       <h3>수입 2천만원 이하면 분리과세를 고를 수 있습니다</h3>
       <div class="know-tw"><table>
         <thead><tr><th>분리과세</th><th>미등록</th><th>등록임대주택</th></tr></thead>
